@@ -1,5 +1,14 @@
 # 🌦️ Live Weather Dashboard
 
+# 🌤️ Live Weather Dashboard
+
+![HTML](https://img.shields.io/badge/HTML-5-orange)
+![CSS](https://img.shields.io/badge/CSS-3-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+![OpenWeather API](https://img.shields.io/badge/API-OpenWeather-green)
+
+A responsive **Weather Dashboard** built using **HTML, CSS, and JavaScript**...
+
 A responsive **Weather Dashboard** built using **HTML, CSS, and JavaScript**. The application allows users to search for any city and view real-time weather information along with a 5-day weather forecast using the **OpenWeather API**.
 
 ---
@@ -65,7 +74,7 @@ The home page provides a simple and user-friendly interface where users can ente
 
 ---
 
-### 🌦 Weather Results
+### 🌦 Weather Results & 5-Day Forecast
 
 The results page displays the current weather details, including temperature, humidity, wind speed, weather condition, and a 5-day weather forecast with dynamic weather backgrounds.
 
