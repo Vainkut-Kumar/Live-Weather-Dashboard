@@ -1,13 +1,11 @@
-# 🌦️ Live Weather Dashboard
-
 # 🌤️ Live Weather Dashboard
 
-![HTML](https://img.shields.io/badge/HTML-5-orange)
-![CSS](https://img.shields.io/badge/CSS-3-blue)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
-![OpenWeather API](https://img.shields.io/badge/API-OpenWeather-green)
-
-A responsive **Weather Dashboard** built using **HTML, CSS, and JavaScript**...
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-5-orange" />
+  <img src="https://img.shields.io/badge/CSS-3-blue" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow" />
+  <img src="https://img.shields.io/badge/API-OpenWeather-green" />
+</p>
 
 A responsive **Weather Dashboard** built using **HTML, CSS, and JavaScript**. The application allows users to search for any city and view real-time weather information along with a 5-day weather forecast using the **OpenWeather API**.
 
@@ -63,6 +61,16 @@ Live-Weather-Dashboard/
 6. Enter a city name and click **Search** to view the weather information.
 
 ---
+
+## 🔑 API Setup
+
+1. Go to https://openweathermap.org/
+2. Create a free account
+3. Generate your API key
+4. Open `result.js`
+5. Replace the API key with your own
+
+   
 
 ## 📸 Project Screenshots
 
