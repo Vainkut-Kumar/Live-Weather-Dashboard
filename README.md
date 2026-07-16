@@ -57,20 +57,21 @@ Live-Weather-Dashboard/
 
 ## 📸 Project Screenshots
 
-### Home Page
+### 🏠 Home Page
 
-*(Add a screenshot after uploading it to the images folder.)*
+The home page provides a simple and user-friendly interface where users can enter the name of any city to search for its weather information.
 
-### Weather Results
-
-*(Add a screenshot after uploading it to the images folder.)*
-
-### 5-Day Forecast
-
-*(Add a screenshot after uploading it to the images folder.)*
+![Home Page](images/home-page.png)
 
 ---
 
+### 🌦 Weather Results
+
+The results page displays the current weather details, including temperature, humidity, wind speed, weather condition, and a 5-day weather forecast with dynamic weather backgrounds.
+
+![Weather Results](images/weather-results.png)
+
+---
 ## 📚 Learning Outcomes
 
 This project helped me improve my understanding of:
