@@ -1,0 +1,102 @@
+# 🌦️ Live Weather Dashboard
+
+A responsive **Weather Dashboard** built using **HTML, CSS, and JavaScript**. The application allows users to search for any city and view real-time weather information along with a 5-day weather forecast using the **OpenWeather API**.
+
+---
+
+## ✨ Features
+
+- 🔍 Search weather by city name
+- 🌡️ Display current temperature
+- 💧 Display humidity
+- 💨 Display wind speed
+- ☁️ Display current weather condition
+- 📅 View a 5-day weather forecast
+- 🎨 Dynamic background changes based on weather conditions
+- ❌ Error handling for invalid city names
+- 📱 Responsive and user-friendly interface
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML
+- CSS
+- JavaScript (Vanilla JavaScript)
+- OpenWeather API
+
+---
+
+## 📂 Project Structure
+
+```text
+Live-Weather-Dashboard/
+│
+├── index.html        # Home page
+├── result.html       # Weather results page
+├── style.css         # Application styling
+├── script.js         # Search page functionality
+├── result.js         # API integration and weather display
+├── image.jpg         # Default background image
+├── images/           # Weather animation backgrounds
+└── README.md         # Project documentation
+```
+
+---
+
+## ▶️ How to Run
+
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the **Live Server** extension.
+4. Right-click **index.html**.
+5. Select **Open with Live Server**.
+6. Enter a city name and click **Search** to view the weather information.
+
+---
+
+## 📸 Project Screenshots
+
+### Home Page
+
+*(Add a screenshot after uploading it to the images folder.)*
+
+### Weather Results
+
+*(Add a screenshot after uploading it to the images folder.)*
+
+### 5-Day Forecast
+
+*(Add a screenshot after uploading it to the images folder.)*
+
+---
+
+## 📚 Learning Outcomes
+
+This project helped me improve my understanding of:
+
+- HTML
+- CSS
+- JavaScript
+- DOM Manipulation
+- Fetch API
+- API Integration
+- JSON Data Handling
+- Responsive Web Design
+
+---
+
+## 👨‍💻 Author
+
+**Vainkut Kumar**
+
+BS Computer Science Student  
+FAST National University of Computer and Emerging Sciences (FAST-NUCES)
+
+GitHub: https://github.com/Vainkut-Kumar
+
+---
+
+## 📄 License
+
+This project is created for educational and learning purposes.
